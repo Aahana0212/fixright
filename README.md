@@ -31,6 +31,20 @@ You need [Local](https://localwp.com), a free app that runs WordPress with PHP a
 
 The pages, services and menu are created automatically the first time.
 
+## Screenshots
+
+### Home page
+<img width="1917" height="956" alt="image" src="https://github.com/user-attachments/assets/ae3e7fab-474b-45f1-98fd-5b75bccb521c" />
+
+
+### Contact form
+<img width="1917" height="961" alt="image" src="https://github.com/user-attachments/assets/d0202e9b-112d-4c0d-897a-fd58f8b87518" />
+
+
+### Enquiries dashboard
+
+<img width="1917" height="956" alt="image" src="https://github.com/user-attachments/assets/81784d0a-da10-4d6b-b2bb-ec0d72371103" />
+
 ## Change the design
 
 The compiled CSS is included. Node.js is needed only if you add or change Tailwind classes:
