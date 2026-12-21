@@ -1,0 +1,13 @@
+{
+  "name": "fixright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i themes/fixright/src/input.css -o themes/fixright/assets/theme.css --minify",
+    "watch": "tailwindcss -i themes/fixright/src/input.css -o themes/fixright/assets/theme.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

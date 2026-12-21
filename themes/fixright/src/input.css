@@ -1,0 +1,23 @@
+/* Edit this file, then run "npm run build". Do not edit assets/theme.css by hand. */
+@import "tailwindcss" source(none);
+@source "../**/*.php";
+
+@theme {
+  --color-ink: #1b2230;
+  --color-navy: #1d2f6f;
+  --color-brick: #c73e2b;
+  --color-brick-dark: #a52f1f;
+  --color-mist: #eef1f6;
+}
+
+/* Text written in the WordPress editor has no Tailwind classes, so style it here. */
+.entry p { max-width: 65ch; margin-bottom: 1rem; line-height: 1.7; }
+.entry a { text-decoration: underline; }
+.entry ul { list-style: disc; padding-left: 1.5rem; margin-bottom: 1rem; }
+
+/* WordPress prints the menu HTML itself. */
+.main-menu { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-weight: 600; }
+.main-menu a:hover,
+.main-menu .current-menu-item > a { text-decoration: underline; text-underline-offset: 5px; }
+
+:focus-visible { outline: 3px solid var(--color-brick); outline-offset: 2px; }
